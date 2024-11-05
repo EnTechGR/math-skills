@@ -7,7 +7,7 @@ import (
 	"strconv"
 )
 
-func Average(data []byte) {
+func Average(data []byte) int {
 	var myResult int
 	myCounter := 0
 	mySum := 0
@@ -22,6 +22,6 @@ func Average(data []byte) {
 		mySum += x
 	}
 	myResult = mySum / myCounter
-	fmt.Println(myResult)
-
+	//fmt.Println("Average: ",myResult)
+	return int(myResult)
 }

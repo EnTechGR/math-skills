@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"math-skills/tools"
 	"os"
 )
@@ -11,6 +12,9 @@ func main() {
 		os.Exit(1)
 	}
 
-	tools.Average(myData)
+	fmt.Println("Average: ",tools.Average(myData))
+	fmt.Println("Median: ",tools.Median(myData))
+	fmt.Println("Variance: ",tools.Variance(myData))
+	fmt.Println("Standard Deviation: ", tools.StdDev(myData))
 
 }
